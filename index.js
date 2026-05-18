@@ -2077,3 +2077,12 @@ addLog(
 addLog("=".repeat(50));
 
 createBot();
+bot.on('chat', (username, message) => {
+
+  if (username === bot.username) return;
+
+  if (message.toLowerCase() === '/selvix hello') {
+    bot.chat('[SELVIX]: Systems online.');
+  }
+
+});
